@@ -1,0 +1,37 @@
+# --------------------
+# Environment variables
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+
+# --------------------
+# Virtual Environment
+# --------------------
+venv/
+.env/venv/
+.venv/
+
+# --------------------
+# FastAPI / Uvicorn
+# --------------------
+*.log
+
+# --------------------
+# IDE / OS
+# --------------------
+.vscode/
+.idea/
+.DS_Store
